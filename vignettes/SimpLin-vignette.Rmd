@@ -1,0 +1,41 @@
+---
+title: "SimpLin-vignette"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{SimpLin-vignette}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(SimpLin)
+```
+
+The `SimpLin` package makes running simple linear regression simple and easy. This document introduces you to how to use the `SimpLinR` function.
+
+## Data Randomly Generated Simple Linear Regression
+
+Here we will generate some data using the random function, which I have set to seed for consistency.
+
+```{r}
+set.seed(31)
+Predictors <- c(1:10)
+Responses  <- 2*Predictors + rnorm(10)
+Predictors
+Responses
+```
+
+## Useage
+
+Now that we have our generated data, we want to run simple linear regression on them. To do this we can use our `SimpLin` package, and call the function `SimpLinR` on our data. Our function is order specific so we must call it as `SimpLinR(Predictors, Responses)`. We will get a list in return, which contains the estimated coefficients (order $\hat{\beta}_0, \ \hat{\beta}_1$) and standard errors respectively. We are also given confidence intervals, as well as the residuals and predicted values.
+
+```{r}
+SimpLinR(Predictors, Responses)
+```

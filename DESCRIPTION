@@ -1,0 +1,17 @@
+Package: SimpLin
+Type: Package
+Title: Simple Linear Regression
+Version: 1.0
+Date: 2025-08-31
+Author: Adon Osimo
+Maintainer: Adon Osimo <ajosimo88@gmail.com>
+Description: It takes 2 vectors (x and y) and runs simple linear regression on them. It returns a list of useful linear regression objects such as 
+    the beta coefficients, thier standard errors, confidence intervals for the parameters, residuals, and predicted values.
+License: gpl(>= 3.0)
+Imports: Rcpp (>= 1.1.0)
+LinkingTo: Rcpp, RcppArmadillo
+RoxygenNote: 7.3.2
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
