@@ -15,3 +15,5 @@ Suggests:
     knitr,
     rmarkdown
 VignetteBuilder: knitr
+URL: https://github.com/adon-osimo/SimpLin
+BugReports: https://github.com/adon-osimo/SimpLin/issues
