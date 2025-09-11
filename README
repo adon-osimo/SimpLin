@@ -1,1 +1,6 @@
-create a step by step to download file
+Run a simple linear regression using RcppArmadillo. The package has one function `SimpLinR`, which takes in two vectors and outputs a list containing relevant information about the regression.
+
+To download and and load package in R, run the following code:
+
+devtools::install_github("https://github.com/adon-osimo/SimpLin")
+library(SimpLin)
